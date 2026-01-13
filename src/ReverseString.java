@@ -6,6 +6,9 @@ public class ReverseString {
     }
 
     public static String reverseString(String str) {
+        if(str==null || str.isEmpty()){
+            return str;
+        }
         char[] chars = str.toCharArray();
         int left = 0, right = chars.length - 1;
 
